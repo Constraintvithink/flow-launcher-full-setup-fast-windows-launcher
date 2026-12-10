@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://constraintvithink.github.io/flow-launcher-full-setup-fast-windows-launcher/sitemap.xml
